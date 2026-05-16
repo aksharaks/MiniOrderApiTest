@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MiniOrderApi.Application/MiniOrderApi.Application.csproj" />
+  <Project Path="MiniOrderApi.Domain/MiniOrderApi.Domain.csproj" />
+  <Project Path="MiniOrderApi.Infrastructure/MiniOrderApi.Infrastructure.csproj" />
+  <Project Path="MiniOrderApiTest/MiniOrderApiTest.csproj" />
+</Solution>
